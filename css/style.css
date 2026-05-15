@@ -1,0 +1,376 @@
+@charset "UTF-8";
+
+/* 共通部分
+------------------------------- */
+html {
+    font-size: 100%;
+}
+body {
+    font-family: "Noto Sans JP", sans-serif;
+    line-height: 1.8;
+    color: #f5f5f5;
+    background-color: #0a0a0a;
+    letter-spacing: 0.04em;
+    overflow-x: hidden; /* カフェのブラウンからダークグレーに変更 */
+}
+a {
+     text-decoration: none;
+     color: rgb(255, 255, 255); /* リンクをブルーに */
+}
+a:hover {
+    color: #ff2a2a;
+    transition: 0.3s;
+}
+img {
+    max-width: 100%;
+}
+
+/* レイアウト */
+.wrapper {
+    max-width: 1120px;
+    margin: auto;
+    padding: 0 1.5rem;
+}
+.align-center {
+    text-align: center;
+}
+
+/* 見出し */
+.font-english {
+    font-family: "Orbitron", sans-serif;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+.page-title,
+.heading-large,
+.heading-medium {
+    font-size: 5rem;
+    font-weight: 700;
+    text-align: center;
+    color: #ffffff;
+    letter-spacing: 0.2em;
+    text-shadow: none;
+}
+.page-title {
+     color: #ffffff;
+   	 text-shadow:
+     0 0 8px rgba(124, 255, 0, 0.7),
+     0 0 18px rgba(124, 255, 0, 0.4);
+}
+.heading-large {
+    margin-bottom: 1rem;
+}
+
+/* ボタン */
+.btn {
+    display: inline-block;
+    border: 1px solid #7CFF00;
+    color: #7CFF00;
+    background: transparent;
+    padding: 1rem 2.5rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+}
+.btn:hover {
+     background: #7CFF00;
+     color: #000;
+}
+
+/* ヘッダー
+------------------------------- */
+.page-header {
+    padding-top: 1rem;
+}
+.logo-text {
+    font-size: 2rem;
+    color: #fff;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+.logo-text:hover {
+    text-decoration: none;
+    color: #e0e0e0;
+}
+.main-nav {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    font-size: 0.9rem;
+    list-style: none;
+    letter-spacing: 0.2em;
+}
+.main-nav a {
+    color: #fff;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+.main-nav a:hover {
+  color: #7CFF00;
+}
+
+/* ヘッダーカバー画像
+------------------------------- */
+.cover {
+    position: relative;
+    background:
+        radial-gradient(circle at center, #c300ff 0%, #6f00b5 45%, #1a0029 100%);
+    background-size: cover;
+    background-position: center;
+    height: 350px;
+    overflow: hidden;
+    border-bottom: 1px solid #7CFF00;
+}
+.sub-cover {
+    background-color: rgb(248, 211, 7);
+    background-size: cover;
+    background-position: center;
+    height: 350px;
+    margin-bottom: 4rem;
+}
+.cover-works{
+	position: relative;
+    background:
+   		 radial-gradient(circle at center, #ff3c00 0%,#b30000 45%,#2a0000 100% );
+    background-size: cover;
+    background-position: center;
+    height: 350px;
+    overflow: hidden;
+    border-bottom: 1px solid #ff9900;
+}
+.cover-blog{
+    position: relative;
+    background: radial-gradient( circle at center, #ffd800 0%, #caa400 45%, #2b2400 100% );
+    background-size: cover;
+    background-position: center;
+    height: 350px;
+    overflow: hidden;
+    border-bottom: 1px solid #7ec8ff;
+}
+
+
+/* ※ 画像を用意する場合はここにPC等の背景画像のパスを指定します */
+/*
+.cover-home { background-image: url(../images/hero-home.jpg); }
+.cover-blog { background-image: url(../images/hero-blog.jpg); }
+.cover-works { background-image: url(../images/hero-works.jpg); }
+*/
+
+/* HOME (index)
+------------------------------- */
+.about {
+    max-width: 800px;
+    padding: 0 1.5rem;
+    margin: 4rem auto 4rem;
+    
+    background-color: rgb(255, 0, 0);
+    background-size: cover;
+    background-position: center;
+    height: 350px;
+    margin-bottom: 4rem;
+}
+.about p {
+    margin-bottom: 2rem;
+    font-size: 1.1rem;
+}
+
+/* BLOG (blog.html)
+------------------------------- */
+.post {
+    margin-bottom: 3rem;
+}
+.post-title {
+    font-weight: bold;
+    font-size: 1.75rem;
+    margin-bottom: 1rem;
+}
+.post-info {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    align-items: center;
+}
+.post-cat {
+    display: flex;
+    gap: 0.5rem;
+    list-style: none;
+}
+.post-cat a {
+    color: #555;
+    background-color: #f1f3f5;
+    border-radius: 4px;
+    font-size: 0.875rem;
+    padding: 0.25rem 0.75rem;
+}
+.post-cat a:hover {
+    background-color: #e9ecef;
+    text-decoration: none;
+}
+.post-date {
+    color: #888;
+    font-size: 0.875rem;
+}
+.post-thumbnail {
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+    border: 1px solid #ddd;
+}
+.post p {
+	color: #ddd;
+    margin-bottom: 1.5rem;
+    line-height: 1.8;
+}
+
+/* サイドバー */
+.side-menu {
+    list-style: none;
+    margin-bottom: 3rem;
+}
+.sidebarfont-english{
+	font-family: "Orbitron", sans-serif;
+    color: rgb(255, 255, 255);
+    font-size: 2rem;
+    letter-spacing: 0.15em;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+.side-menu li {
+    border-bottom: 1px solid rgb(248, 211, 7);
+}
+.side-menu a {
+    color: rgb(0, 128, 255);
+    display: block;
+    padding: 0.75rem 0;
+}
+.side-menu a:hover {
+    color: rgb(0, 128, 255);
+    padding-left: 0.5rem;
+    transition: padding 0.3s;
+    color: #FFD800;
+
+}
+
+/* WORKS (works.html)
+------------------------------- */
+.grid {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: repeat(2, 1fr);
+    margin-bottom: 4rem;
+}
+.item {
+    background:
+        linear-gradient(135deg, #2b0000 0%, #120000 100% );
+    border: 1px solid #ff7b00;
+    border-radius: 8px;
+    padding: 1rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s;
+    border-top: 2px solid #ff7b00;
+}
+.item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px rgba(255, 80, 0, 0.25);
+}
+.item img {
+    aspect-ratio: 16/9; /* アプリのスクショが映えるように16:9に変更 */
+    object-fit: cover;
+    border-radius: 4px;
+    margin-bottom: 1rem;
+    border: 1px solid #eee;
+}
+.item p {
+    font-size: 0.9rem;
+    color: #ccc;
+}
+.item strong {
+    color: #7CFF00;
+    font-size: 1.1rem;
+}
+
+/* フッター
+------------------------------- */
+.page-footer {
+    background-color: #000;
+    padding-top: 4rem;
+    border-top: 1px solid #7CFF00;
+    color: #f5f5f5;
+}
+.page-footerwork{
+	border-top: 1px solid #ff9900;
+}
+.page-footerblog{
+	border-top: 1px solid #7ec8ff;
+}
+.page-footer .heading-large {
+    color: #ffffff;
+}
+.info {
+    width: 100%;
+    max-width: 500px;
+    margin: auto;
+    padding: 0 1.5rem;
+    border-spacing: 0;
+}
+.info th,
+.info td {
+     border-bottom: 1px solid #333;
+    color: rgb(255, 255, 255);
+}
+.info th {
+    text-align: left;
+    font-weight: bold;
+    padding: 1rem;
+    color: #555;
+    width: 30%;
+}
+.info td {
+    padding: 1rem 0;
+}
+.copyright {
+    background-color: #343a40;
+    text-align: center;
+    padding: 1.5rem 0;
+    margin-top: 4rem;
+    color: #adb5bd;
+}
+
+/* デスクトップ版
+------------------------------- */
+@media (min-width: 800px) {
+    .page-title {
+        font-size: 4rem;
+    }
+    .heading-large {
+        font-size: 3rem;
+    }
+    .post-title {
+        font-size: 2.2rem;
+    }
+
+    .page-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .blog-contents {
+        display: flex;
+        justify-content: space-between;
+    }
+    .post {
+        width: 70%;
+    }
+    .sidebar {
+        width: 25%;
+    }
+    .sidebar .heading-medium {
+        text-align: left;
+        margin-bottom: 1rem;
+        border-bottom: 2px solid #333;
+        padding-bottom: 0.5rem;
+    }
+
+    .grid {
+        gap: 2.5rem;
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
